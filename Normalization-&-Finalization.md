@@ -1,6 +1,12 @@
+# ER Diagram
+
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/aa07baa3-9065-4ba2-b95b-f21ccd7ca338" width="1920" height="600">
+
 # Normalization
 
 ## Assigns
+
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/f20997de-ce27-4619-8d53-d885e81a9121" width="700" height="300">
 
 - Unnormalized Form: **P_ID(PK)**, P_name, P_duration, P_type, **D_ID(PK)**, D_name, D_head
 - **1NF**: **P_ID(PK)**, P_name, P_duration, P_type, **D_ID(PK)**, D_name, D_head
@@ -16,6 +22,8 @@
 
 ## Conducts
 
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/f454bcf0-344b-469e-a887-845251330f36" width="700" height="300">
+
 - Unnormalized Form: **D_ID(PK)**, D_name, D_head, **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
 - **1NF**: **D_ID(PK)**, D_name, D_head, **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
 - **2NF**:
@@ -28,27 +36,7 @@
 
 ## Sits
 
-```mermaid
----
-title: Sits
----
-erDiagram
-    STUDENT }|--|{ EXAM : sits
-    STUDENT {
-        number S_ID PK
-        string S_name
-        string S_mail
-        string S_contact
-        string EnrollYear
-    }
-    EXAM {
-        int  E_ID PK
-        string E_Date
-        string E_type
-        string E_roomno
-        number Mark
-    }
-```
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/43aeee54-af79-44c7-b50c-3898f5f12dc7" width="800" height="300">
 
 - Unnormalized Form: **S_ID(PK)**, S_name, S_mail, S_contact, EnrollYear, **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
 - **1NF**: **S_ID(PK)**, S_name, S_mail, S_contact, EnrollYear, **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
@@ -64,6 +52,8 @@ erDiagram
 
 ## Teaches
 
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/40f380c1-a0a0-4026-bdaf-d988add6a5a5" width="400" height="300">
+
 - Unnormalized Form: **F_ID(PK)**, F_name, F_contact, F_mail, **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear
 - **1NF**: **F_ID(PK)**, F_name, F_contact, F_mail, **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear
 - **2NF**:
@@ -75,6 +65,8 @@ erDiagram
   2. **F_ID(PK)**, F_name, F_contact, F_mail
 
 ## Attends
+
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/f46373b5-c45a-4e96-a201-5cd99ab7b675" width="500" height="300">
 
 - Unnormalized Form: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **Cl_roomno(PK)**, Cl_time, Cl_name
 - **1NF**: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **Cl_roomno(PK)**, Cl_time, Cl_name
@@ -90,6 +82,8 @@ erDiagram
 
 ## Enrolls
 
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/8c272be5-3ed9-4c24-8db2-cd0600cee53e" width="400" height="300">
+
 - Unnormalized Form: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **P_ID(PK)**, P_name, P_duration, P_type
 - **1NF**: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **P_ID(PK)**, P_name, P_duration, P_type
 - **2NF**:
@@ -102,6 +96,9 @@ erDiagram
   3. **S_ID(PK)**, _P_ID(FK)_
 
 ## Takes
+
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/5a2f84cc-80cc-4b3d-92bb-7d18f04a4ec0" width="600" height="300">
+
 
 - Unnormalized Form: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **C_ID(PK)**, C_name, C_duration, C_credit
 - **1NF**: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **C_ID(PK)**, C_name, C_duration, C_credit
@@ -117,6 +114,9 @@ erDiagram
 
 ## Chooses
 
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/2542a3ae-64a2-4c38-b4c5-6f989d036a3d" width="700" height="300">
+
+
 - Unnormalized Form: **F_ID(PK)**, F_name, F_contact, F_mail, **C_ID(PK)**, C_name, C_duration, C_credit
 - **1NF**: **F_ID(PK)**, F_name, F_contact, F_mail, **C_ID(PK)**, C_name, C_duration, C_credit
 - **2NF**:
@@ -131,6 +131,8 @@ erDiagram
 
 ## Has
 
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/5e72ea2b-2504-43a9-b7ad-1342121f00a4" width="700" height="300">
+
 - Unnormalized Form: **C_ID(PK)**, C_name, C_duration, C_credit, **E_ID(PK)**, E_date, E_type, E_roomno, Mark
 - **1NF**: **C_ID(PK)**, C_name, C_duration, C_credit, **E_ID(PK)**, E_date, E_type, E_roomno, Mark
 - **2NF**:
@@ -142,6 +144,9 @@ erDiagram
   2. **E_ID(PK)**, E_date, E_type, E_roomno, Mark, _C_ID(FK)_
 
 ## Offers
+
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/07ac9428-28c7-4a07-81a4-cf60013f9277" width="600" height="300">
+
 
 - Unnormalized Form: **D_ID(PK)**, D_name, D_head, **F_ID(PK)**, F_name, F_contact, F_mail, _C_ID(FK)_, C_name, C_duration, C_credit
 - **1NF**: **D_ID(PK)**, D_name, D_head, **F_ID(PK)**, F_name, F_contact, F_mail, _C_ID(FK)_, C_name, C_duration, C_credit
@@ -155,6 +160,9 @@ erDiagram
 
 ## Observes
 
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/424df486-4a52-4f43-9015-1ee6be54c8ab" width="700" height="300">
+
+
 - Unnormalized Form: **D_ID(PK)**, D_name, D_head, **A_mail(PK)**, A_name, A_role, A_contact
 - **1NF**: **D_ID(PK)**, D_name, D_head, **A_mail(PK)**, A_name, A_role, A_contact
 - **2NF**:
@@ -167,6 +175,9 @@ erDiagram
 
 ## Gets
 
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/1ab39668-da83-486e-acce-6e7b09535cb3" width="300" height="300">
+
+
 - Unnormalized Form: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **G_ID(PK)**, CGPA, Semester, Sem_year
 - **1NF**: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **G_ID(PK)**, CGPA, Semester, Sem_year
 - **2NF**:
@@ -178,6 +189,8 @@ erDiagram
   2. **G_ID(PK)**, CGPA, Semester, Sem_year
 
 ## Submits
+
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/b5380d6c-ea48-41d7-aa1d-83f3a0ee7d6b" width="700" height="300">
 
 - Unnormalized Form: **F_ID(PK)**, F_name, F_contact, F_mail, **G_ID(PK)**, CGPA, Semester, Sem_year
 - **1NF**: **F_ID(PK)**, F_name, F_contact, F_mail, **G_ID(PK)**, CGPA, Semester, Sem_year
