@@ -1,6 +1,6 @@
 # ER Diagram
 
-<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/aa07baa3-9065-4ba2-b95b-f21ccd7ca338" width="1920" height="600">
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/aa07baa3-9065-4ba2-b95b-f21ccd7ca338" width="1200" height="600">
 
 # Normalization
 
