@@ -183,11 +183,11 @@ erDiagram
 - **1NF**: **F_ID(PK)**, F_name, F_contact, F_mail, **G_ID(PK)**, CGPA, Semester, Sem_year
 - **2NF**:
   1. **F_ID(PK)**, F_name, F_contact, F_mail
-  2. **G_ID(PK)**, CGPA, Semester, Sem*year, _F_ID(FK)_
+  2. **G_ID(PK)**, CGPA, Semester, Sem_year, _F_ID(FK)_
 - **3NF**: Same as 2NF
 - Tables:
   1. **F_ID(PK)**, F_name, F_contact, F_mail
-  2. **G_ID(PK)**, CGPA, Semester, Sem*year, _F_ID(FK)_
+  2. **G_ID(PK)**, CGPA, Semester, Sem_year, _F_ID(FK)_
 
 # Finalization
 
@@ -222,4 +222,4 @@ erDiagram
   22. **S_ID(PK)**, S*name, S_contact, S_mail, EnrollYear, _G_ID(FK)_
   23. **G_ID(PK)**, CGPA, Semester, Sem_year
   - ~~**F_ID(PK)**, F_name, F_contact, F_mail~~
-  24. **G_ID(PK)**, CGPA, Semester, Sem*year, _F_ID(FK)_
+  24. **G_ID(PK)**, CGPA, Semester, Sem_year, _F_ID(FK)_
