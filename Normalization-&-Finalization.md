@@ -38,15 +38,15 @@
 
 <img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/43aeee54-af79-44c7-b50c-3898f5f12dc7" width="800" height="300">
 
-- Unnormalized Form: **S_ID(PK)**, S_name, S_mail, S_contact, EnrollYear, **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
-- **1NF**: **S_ID(PK)**, S_name, S_mail, S_contact, EnrollYear, **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
+- Unnormalized Form: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
+- **1NF**: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
 - **2NF**:
-  1. **S_ID(PK)**, S_name, S_mail, S_contact, EnrollYear
+  1. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear
   2. **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
   3. **S_ID(PK)**, _E_ID(FK)_
 - **3NF**: Same as 2NF
 - Tables:
-  1. **S_ID(PK)**, S_name, S_mail, S_contact, EnrollYear
+  1. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear
   2. **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
   3. **S_ID(PK)**, _E_ID(FK)_
 
@@ -88,11 +88,11 @@
 - **1NF**: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **P_ID(PK)**, P_name, P_duration, P_type
 - **2NF**:
   1. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear
-  2. **P_ID(PK)**, P_name, P_duration
+  2. **P_ID(PK)**, P_name, P_duration, P_type
   3. **S_ID(PK)**, _P_ID(FK)_
 - Tables:
   1. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear
-  2. **P_ID(PK)**, P_name, P_duration
+  2. **P_ID(PK)**, P_name, P_duration, P_type
   3. **S_ID(PK)**, _P_ID(FK)_
 
 ## Takes
@@ -209,30 +209,57 @@
   3. **P_ID(PK)**, _D_ID(FK)_
   4. **D_ID(PK)**, D_name, D_head, _E_ID(FK)_
   5. **E_ID(PK)**, E_Date, E_type, E_roomno, Mark
-  6. **S_ID(PK)**, S_name, S_mail, S_contact, EnrollYear
+  6. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear
   - ~~**E_ID(PK)**, E_Date, E_type, E_roomno, Mark~~
   7. **S_ID(PK)**, _E_ID(FK)_
   8. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, _F_ID(FK)_
   9. **F_ID(PK)**, F_name, F_contact, F_mail
-  10. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear
-  11. **Cl_roomno(PK)**, Cl_time, Cl_name
-  12. **S_ID(PK)**, _Cl_roomno(FK)_
   - ~~**S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear~~
-  13. **P_ID(PK)**, P_name, P_duration
-  14. **S_ID(PK)**, _P_ID(FK)_
+  10. **Cl_roomno(PK)**, Cl_time, Cl_name
+  11. **S_ID(PK)**, _Cl_roomno(FK)_
   - ~~**S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear~~
-  15. **C_ID(PK)**, C_name, C_duration, C_credit
-  16. **S_ID(PK)**, _C_ID(FK)_
+  - ~~**P_ID(PK)**, P_name, P_duration, P_type~~
+  12. **S_ID(PK)**, _P_ID(FK)_
+  - ~~**S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear~~
+  13. **C_ID(PK)**, C_name, C_duration, C_credit
+  14. **S_ID(PK)**, _C_ID(FK)_
   - ~~**F_ID(PK)**, F_name, F_contact, F_mail~~
   - ~~**C_ID(PK)**, C_name, C_duration, C_credit~~
-  17. **F_ID(PK)**, _C_ID(FK)_
+  15. **F_ID(PK)**, _C_ID(FK)_
   - ~~**C_ID(PK)**, C_name, C_duration, C_credit~~
-  18. **E_ID(PK)**, E_date, E_type, E_roomno, Mark, _C_ID(FK)_
+  16. **E_ID(PK)**, E_date, E_type, E_roomno, Mark, _C_ID(FK)_
   - ~~**D_ID(PK)**, D_name, D_head~~
-  19. **F_ID(PK)**, F*name, F_contact, F_mail, _C_ID(FK)_, C*name, C_duration, C_credit, _D_ID(FK)_
-  20. **D_ID(PK)**, D_name, D_head, _A_mail(FK)_
-  21. **A_mail(PK)**, A_name, A_role, A_contact
-  22. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, _G_ID(FK)_
-  23. **G_ID(PK)**, CGPA, Semester, Sem_year
+  17. **F_ID(PK)**, F*name, F_contact, F_mail, _C_ID(FK)_, C*name, C_duration, C_credit, _D_ID(FK)_
+  18. **D_ID(PK)**, D_name, D_head, _A_mail(FK)_
+  19. **A_mail(PK)**, A_name, A_role, A_contact
+  20. **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, _G_ID(FK)_
+  21. **G_ID(PK)**, CGPA, Semester, Sem_year
   - ~~**F_ID(PK)**, F_name, F_contact, F_mail~~
-  24. **G_ID(PK)**, CGPA, Semester, Sem_year, _F_ID(FK)_
+  22. **G_ID(PK)**, CGPA, Semester, Sem_year, _F_ID(FK)_
+
+  ## Final Tables
+
+  | Table Name       | Table Columns                                                        | Primary Key | Foreign Key      |
+| ---------------- | -------------------------------------------------------------------- | ----------- | ---------------- |
+| program          | P_ID, P_name, P_duration, P_type                                     | P_ID        |                  |
+| dept             | D_ID, D_name, D_head                                                 | D_ID        |                  |
+| prodept          | P_ID, D_ID                                                           | P_ID        | D_ID             |
+| deptexm          | D_ID, D_name, D_head, E_ID                                           | D_ID        | E_ID             |
+| exam             | E_ID, E_Date, E_type, E_roomno, Mark                                 | E_ID        |                  |
+| student          | S_ID, S_name, S_mail, S_contact, EnrollYear                          | S_ID        |                  |
+| stdexam          | S_ID, E_ID                                                           | S_ID        | E_ID             |
+| stdfac           | S_ID, S_name, S_contact, S_mail, EnrollYear, F_ID                    | S_ID        | F_ID             |
+| faculty          | F_ID, F_name, F_contact, F_mail                                      | F_ID        |                  |
+| classroom        | Cl_roomno, Cl_time, Cl_name                                          | Cl_roomno   |                  |
+| stdcls           | S_ID, Cl_roomno                                                      | S_ID        | Cl_roomno        |
+| stdpro           | S_ID, P_ID                                                           | S_ID        | P_ID             |
+| course           | C_ID, C_name, C_duration, C_credit                                   | C_ID        |                  |
+| stdcrs           | S_ID, C_ID                                                           | S_ID        | C_ID             |
+| faccrs           | F_ID, C_ID                                                           | F_ID        | C_ID             |
+| crsexam          | E_ID, E_date, E_type, E_roomno, Mark, C_ID                           | E_ID        | C_ID             |
+| deptofferfaccrs  | F_ID, F_name, F_contact, F_mail, C_ID, C_name, C_duration, C_credit, D_ID | F_ID        | C_ID, D_ID       |
+| deptauth         | D_ID, D_name, D_head, A_mail                                         | D_ID        | A_mail           |
+| authority        | A_mail, A_name, A_role, A_contact                                    | A_mail      |                  |
+| stdgrade         | S_ID, S_name, S_contact, S_mail, EnrollYear, G_ID                    | S_ID        | G_ID             |
+| grade            | G_ID, CGPA, Semester, Sem_year                                       | G_ID        |                  |
+| facgrade         | G_ID, CGPA, Semester, Sem_year, F_ID                                 | G_ID        | F_ID             |
