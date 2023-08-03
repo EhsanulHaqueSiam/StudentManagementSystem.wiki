@@ -1,6 +1,6 @@
 # ER Diagram
 
-<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/aa07baa3-9065-4ba2-b95b-f21ccd7ca338" width="1200" height="600">
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/aa07baa3-9065-4ba2-b95b-f21ccd7ca338" width="800" height="400">
 
 # Normalization
 
@@ -175,8 +175,7 @@
 
 ## Gets
 
-<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/1ab39668-da83-486e-acce-6e7b09535cb3" width="300" height="300">
-
+<img src="https://github.com/EhsanulHaqueSiam/StudentManagementSystem/assets/133691757/14f32d16-5bbe-48f8-9340-2bb927367b39" width="400" height="300">
 
 - Unnormalized Form: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **G_ID(PK)**, CGPA, Semester, Sem_year
 - **1NF**: **S_ID(PK)**, S_name, S_contact, S_mail, EnrollYear, **G_ID(PK)**, CGPA, Semester, Sem_year
