@@ -239,28 +239,28 @@
 
 ## Final Tables 
 
-| Table No | Table Name       | Table Columns                                                           | Primary Key | Foreign Key    |
-| -------- | ---------------- | ----------------------------------------------------------------------- | ----------- | -------------- |
-| 1        | program          | P_ID, P_name, P_duration, P_type                                        | P_ID        |                |
-| 2        | dept             | D_ID, D_name, D_head                                                    | D_ID        |                |
-| 3        | prodept          | P_ID, D_ID                                                              | P_ID        | D_ID           |
-| 4        | deptconductexam  | E_ID, E_Date, E_type, E_roomno, Mark, D_ID                              | E_ID        | D_ID           |
-| 5        | student          | S_ID, S_name, S_mail, S_contact, EnrollYear                             | S_ID        |                |
-| 6        | exam             | E_ID, E_Date, E_type, E_roomno, Mark                                    | E_ID        |                |
-| 7        | stdexam          | S_ID, E_ID                                                              | S_ID        | E_ID           |
-| 8        | stdfac           | S_ID, S_name, S_contact, S_mail, EnrollYear, F_ID                       | S_ID        | F_ID           |
-| 9        | faculty          | F_ID, F_name, F_contact, F_mail                                         | F_ID        |                |
-| 10       | classroom        | Cl_roomno, Cl_time, Cl_name                                             | Cl_roomno   |                |
-| 11       | stdcls           | S_ID, Cl_roomno                                                         | S_ID        | Cl_roomno      |
-| 12       | stdpro           | S_ID, P_ID                                                              | S_ID        | P_ID           |
-| 13       | course           | C_ID, C_name, C_duration, C_credit                                      | C_ID        |                |
-| 14       | stdcrs           | S_ID, C_ID                                                              | S_ID        | C_ID           |
-| 15       | faccrs           | F_ID, C_ID                                                              | F_ID        | C_ID           |
-| 16       | crsexam          | E_ID, E_date, E_type, E_roomno, Mark, C_ID                              | E_ID        | C_ID           |
-| 17       | deptofferfaccrs  | F_ID, Fname, F_contact, F_mail, C_ID, Cname, C_duration, C_credit, D_ID | F_ID        | C_ID, D_ID     |
-| 18       | deptauth         | D_ID, D_name, D_head, A_mail                                            | D_ID        | A_mail         |
-| 19       | authority        | A_mail, A_name, A_role, A_contact                                       | A_mail      |                |
-| 20       | stdgrade         | S_ID, S_name, S_contact, S_mail, EnrollYear, G_ID                       | S_ID        | G_ID           |
-| 21       | grade            | G_ID, CGPA, Semester, Sem_year                                          | G_ID        |                |
-| 22       | facgrade         | G_ID, CGPA, Semester, Sem_year, F_ID                                    | G_ID        | F_ID           |
+| Table No | Table Name       | Table Columns                                                            | Primary Key | Foreign Key    |
+| -------- | ---------------- | ------------------------------------------------------------------------ | ----------- | -------------- |
+| 1        | program          | P_ID, P_name, P_duration, P_type                                         | P_ID        |                |
+| 2        | dept             | D_ID, D_name, D_head                                                     | D_ID        |                |
+| 3        | prodept          | P_ID, D_ID                                                               | P_ID        | D_ID           |
+| 4        | deptconductexam  | E_ID, E_Date, E_type, E_roomno, Mark, D_ID                               | E_ID        | D_ID           |
+| 5        | student          | S_ID, S_name, S_mail, S_contact, EnrollYear                              | S_ID        |                |
+| 6        | exam             | E_ID, E_Date, E_type, E_roomno, Mark                                     | E_ID        |                |
+| 7        | stdexam          | S_ID, E_ID                                                               | S_ID        | E_ID           |
+| 8        | stdfac           | S_ID, S_name, S_contact, S_mail, EnrollYear, F_ID                        | S_ID        | F_ID           |
+| 9        | faculty          | F_ID, F_name, F_contact, F_mail                                          | F_ID        |                |
+| 10       | classroom        | Cl_roomno, Cl_time, Cl_name                                              | Cl_roomno   |                |
+| 11       | stdcls           | S_ID, Cl_roomno                                                          | S_ID        | Cl_roomno      |
+| 12       | stdpro           | S_ID, P_ID                                                               | S_ID        | P_ID           |
+| 13       | course           | C_ID, C_name, C_duration, C_credit                                       | C_ID        |                |
+| 14       | stdcrs           | S_ID, C_ID                                                               | S_ID        | C_ID           |
+| 15       | faccrs           | F_ID, C_ID                                                               | F_ID        | C_ID           |
+| 16       | crsexam          | E_ID, E_date, E_type, E_roomno, Mark, C_ID                               | E_ID        | C_ID           |
+| 17       | deptofferfaccrs  | F_ID, F_name, F_contact, F_mail, C_ID, Cname, C_duration, C_credit, D_ID | F_ID        | C_ID, D_ID     |
+| 18       | deptauth         | D_ID, D_name, D_head, A_mail                                             | D_ID        | A_mail         |
+| 19       | authority        | A_mail, A_name, A_role, A_contact                                        | A_mail      |                |
+| 20       | stdgrade         | S_ID, S_name, S_contact, S_mail, EnrollYear, G_ID                        | S_ID        | G_ID           |
+| 21       | grade            | G_ID, CGPA, Semester, Sem_year                                           | G_ID        |                |
+| 22       | facgrade         | G_ID, CGPA, Semester, Sem_year, F_ID                                     | G_ID        | F_ID           |
 
