@@ -1,4 +1,31 @@
+# Database Table Creation for Student Management System
+
+In the **Student Management System** project, a robust and well-organized database forms the foundation of efficient data management. This guide walks you through the process of creating essential database tables required for the system using Oracle SQL.
+
+## Prerequisites
+
+Before you proceed with table creation, ensure the following prerequisites are met:
+
+- **Oracle Database**: Make sure you have an Oracle Database installed and configured on your system. You should also have the necessary permissions to create tables and define relationships.
+
+OR
+
+- **MySQL Database**: Have a MySQL database up and running, and ensure that you have the required permissions to create tables and define relationships.
+
+## Table Creation Steps
+
+Follow these steps to create the required tables for the **Student Management System**:
+
+1. Copy the provided SQL script listed below.
+
+2. Open a preferred SQL client such as SQL*Plus or SQL Developer.
+
+3. Establish a connection to your Oracle Database.
+
+4. Paste the copied SQL script into the SQL client and execute it to create the tables.
+
 # Create Table using Oracle SQL
+
 
 ```sql
 -- Create Table: program
@@ -211,7 +238,8 @@ CREATE TABLE facgrade (
 );
 
 ```
-# Create Table using MySQL 
+
+# Create Table using MySQL
 
 ```sql
 -- Create Table: program
