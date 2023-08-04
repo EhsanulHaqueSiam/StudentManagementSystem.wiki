@@ -1,6 +1,6 @@
 # Database Table Creation for Student Management System
 
-In the **Student Management System** project, a robust and well-organized database forms the foundation of efficient data management. This guide walks you through the process of creating essential database tables required for the system using Oracle SQL.
+In the **Student Management System** project, a robust and well-organized database forms the foundation of efficient data management. This guide walks you through the process of creating essential database tables required for the system using MySQL.
 
 ## Prerequisites
 
