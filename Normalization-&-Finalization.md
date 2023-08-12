@@ -278,7 +278,7 @@ The culmination of the normalization process yields a set of refined and structu
 | 1        | program          | P_ID, P_name, P_duration, P_type                                         | P_ID        |                |
 | 2        | dept             | D_ID, D_name, D_head                                                     | D_ID        |                |
 | 3        | prodept          | P_ID, D_ID                                                               | P_ID        | D_ID           |
-| 4        | deptconductexam  | E_ID, E_Date, E_type, E_roomno, Mark, D_ID                               | E_ID        | D_ID           |
+| 4        | deptexam         | E_ID, E_Date, E_type, E_roomno, Mark, D_ID                               | E_ID        | D_ID           |
 | 5        | student          | S_ID, S_name, S_mail, S_contact, EnrollYear                              | S_ID        |                |
 | 6        | exam             | E_ID, E_Date, E_type, E_roomno, Mark                                     | E_ID        |                |
 | 7        | stdexam          | S_ID, E_ID                                                               | S_ID        | E_ID           |
